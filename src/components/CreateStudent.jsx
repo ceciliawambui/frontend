@@ -14,7 +14,7 @@ function CreateStudent() {
   const handleSubmit = (e) => {
     e.preventDefault(); // Stop the browser's default page reload immediately
 
-    fetch("http://127.0.0.1:8000/api/students/", {
+    fetch("https://django-react-integration.onrender.com/api/students/", {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

@@ -13,7 +13,7 @@ function EditStudent() {
 
   // 1. Initial Fetch (Promises pattern with error handling)
   useEffect(() => {
-    fetch(`http://127.0.0.1:8000/api/students/${id}/`)
+    fetch(`https://django-react-integration.onrender.com/api/students/${id}/`)
       .then((response) => {
         if (!response.ok) {
           throw new Error('Failed to fetch student data');
@@ -35,7 +35,7 @@ function EditStudent() {
   const handleSubmit = (e) => {
     e.preventDefault(); // Stop default browser refresh immediately
 
-    fetch(`http://127.0.0.1:8000/api/students/${id}/`, {
+    fetch(`https://django-react-integration.onrender.com/api/students/${id}/`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',

@@ -13,7 +13,7 @@ function StudentList() {
     //         .catch(error => console.error('Error fetching data:', error)); 
     // }, []);
     const fetchStudents = () => {
-        fetch('http://127.0.0.1:8000/api/students/')
+        fetch('https://django-react-integration.onrender.com/api/students/')
             .then(response => response.json())
             .then(data => {
                 setStudents(data);
@@ -25,7 +25,7 @@ function StudentList() {
 
     }, []);
     const deleteStudent = (id) => {
-        fetch(`http://127.0.0.1:8000/api/students/${id}/`, {
+        fetch(`https://django-react-integration.onrender.com/api/students/${id}/`, {
             method: 'DELETE',
         })
             .then((response) => {
